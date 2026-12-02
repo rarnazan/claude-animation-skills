@@ -1,0 +1,98 @@
+{
+ "file": "lesson.mp4",
+ "width": 1080,
+ "height": 1656,
+ "fps": 30.0,
+ "duration": 94.5,
+ "aspect": "9:16",
+ "cuts_s": [],
+ "shot_lengths_s": [
+  94.5
+ ],
+ "asl_s": 94.5,
+ "hold_ratio": 0.996,
+ "on_twos": 0.0,
+ "motion_energy": 0.03,
+ "motion_peak_per_s": 1.83,
+ "palette": [
+  {
+   "hex": "#f2ede1",
+   "share": 0.477
+  },
+  {
+   "hex": "#e5dfcf",
+   "share": 0.225
+  },
+  {
+   "hex": "#f2ede4",
+   "share": 0.179
+  },
+  {
+   "hex": "#ada9a3",
+   "share": 0.081
+  },
+  {
+   "hex": "#e2e0db",
+   "share": 0.017
+  },
+  {
+   "hex": "#eeeadf",
+   "share": 0.016
+  },
+  {
+   "hex": "#eeeee9",
+   "share": 0.004
+  },
+  {
+   "hex": "#f2ede5",
+   "share": 0.002
+  }
+ ],
+ "flatness": 0.906,
+ "edge_density": 0.078,
+ "luma_mean": 225.7,
+ "luma_sd": 27.6,
+ "sat_mean": 0.073,
+ "energy_curve": [
+  0.1,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.1,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ]
+}

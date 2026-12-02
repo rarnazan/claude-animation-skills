@@ -1,0 +1,98 @@
+{
+ "file": "chef.mp4",
+ "width": 1080,
+ "height": 1080,
+ "fps": 60.0,
+ "duration": 9.6,
+ "aspect": "1:1",
+ "cuts_s": [],
+ "shot_lengths_s": [
+  9.6
+ ],
+ "asl_s": 9.6,
+ "hold_ratio": 0.685,
+ "on_twos": 0.006,
+ "motion_energy": 0.3,
+ "motion_peak_per_s": 1.77,
+ "palette": [
+  {
+   "hex": "#fdfdfd",
+   "share": 0.566
+  },
+  {
+   "hex": "#f8eedc",
+   "share": 0.213
+  },
+  {
+   "hex": "#a8a084",
+   "share": 0.163
+  },
+  {
+   "hex": "#f9fefc",
+   "share": 0.051
+  },
+  {
+   "hex": "#fefdf9",
+   "share": 0.003
+  },
+  {
+   "hex": "#fdfdff",
+   "share": 0.002
+  },
+  {
+   "hex": "#fefefe",
+   "share": 0.001
+  },
+  {
+   "hex": "#fffdfe",
+   "share": 0.0
+  }
+ ],
+ "flatness": 0.63,
+ "edge_density": 0.074,
+ "luma_mean": 228.1,
+ "luma_sd": 49.0,
+ "sat_mean": 0.114,
+ "energy_curve": [
+  0.0,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.1,
+  0.2,
+  0.4,
+  0.6,
+  0.2,
+  0.4,
+  0.4,
+  0.4,
+  0.2,
+  0.3,
+  0.1,
+  0.1,
+  0.1,
+  0.3,
+  1.6,
+  0.8,
+  0.4,
+  0.2,
+  0.7,
+  0.1,
+  0.2,
+  0.4,
+  0.4,
+  0.6,
+  1.0,
+  0.3,
+  0.1,
+  0.1,
+  0.2,
+  0.1,
+  0.2,
+  0.0,
+  0.1,
+  0.0
+ ]
+}
