@@ -1,0 +1,378 @@
+{
+ "id": "ep01_two_pump_heart",
+ "title": "Your heart is two pumps",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "music": {
+  "bpm": 92,
+  "key": 0,
+  "mood": "bright"
+ },
+ "post": {
+  "grain": 4
+ },
+ "facts": "knowledge/medical/heart.md",
+ "scenes": [
+  {
+   "id": "s1_title",
+   "kind": "title",
+   "dur": 3.4,
+   "params": {
+    "bg": "#2b3fd6",
+    "ink": "#fffdf8",
+    "tag": "HEALTH, ILLUSTRATED · No.01",
+    "hero": "heart",
+    "captions": [
+     {
+      "at": 0.45,
+      "text": "Your heart is two pumps",
+      "size": 108,
+      "y": 450,
+      "highlight": "two",
+      "hl": "#ef5b43"
+     }
+    ]
+   },
+   "sfx": [
+    [
+     0.3,
+     "pop_lo"
+    ],
+    [
+     0.5,
+     "swish",
+     0.6
+    ],
+    [
+     0.8,
+     "pop",
+     0.5
+    ]
+   ],
+   "heartbeat": {
+    "bpm": 70,
+    "from": 0.6,
+    "gain": 0.5
+   },
+   "transition": {
+    "type": "wipeup",
+    "dur": 0.35,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "id": "s2_count",
+   "kind": "counter",
+   "dur": 4.4,
+   "params": {
+    "tag": "HEALTH, ILLUSTRATED · No.01",
+    "to": 100000,
+    "num_y": 820,
+    "size": 210,
+    "icon": "heart",
+    "count_at": 0.4,
+    "count_dur": 1.6,
+    "captions": [
+     {
+      "at": 0.15,
+      "text": "Every day it beats about",
+      "size": 64,
+      "y": 560
+     }
+    ],
+    "notes": [
+     {
+      "at": 2.1,
+      "text": "≈ 70 beats a minute × 1,440 minutes",
+      "y": 1420
+     }
+    ],
+    "source": {
+     "text": "AHA · NORMAL RESTING RATE 60-100 BPM",
+     "at": 2.4,
+     "y": 1475
+    }
+   },
+   "sfx": [
+    [
+     0.4,
+     "tick",
+     0.5
+    ],
+    [
+     0.6,
+     "tick",
+     0.5
+    ],
+    [
+     0.8,
+     "tick",
+     0.5
+    ],
+    [
+     1.0,
+     "tick",
+     0.5
+    ],
+    [
+     1.2,
+     "tick",
+     0.45
+    ],
+    [
+     1.45,
+     "tick",
+     0.4
+    ],
+    [
+     1.8,
+     "tick",
+     0.35
+    ],
+    [
+     1.95,
+     "pop_lo"
+    ],
+    [
+     2.0,
+     "chime",
+     0.6
+    ]
+   ],
+   "transition": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s3_inside",
+   "kind": "heart_open",
+   "dur": 6.6,
+   "params": {
+    "tag": "HEALTH, ILLUSTRATED · No.01",
+    "y": 1080,
+    "s0": 0.9,
+    "s1": 1.3,
+    "cut_at": 0.9,
+    "flow_at": 1.6,
+    "labels_at": 1.8,
+    "captions": [
+     {
+      "at": 0.25,
+      "text": "Inside: four chambers",
+      "y": 420,
+      "highlight": "four",
+      "out": 3.1
+     },
+     {
+      "at": 3.3,
+      "text": "Two on top fill up. Two below push out.",
+      "size": 72,
+      "y": 400,
+      "highlight": "push"
+     }
+    ],
+    "notes": [
+     {
+      "at": 1.9,
+      "text": "your right is on the viewer's left",
+      "y": 1480
+     }
+    ]
+   },
+   "sfx": [
+    [
+     0.9,
+     "whoosh",
+     0.6
+    ],
+    [
+     1.8,
+     "pop",
+     0.4
+    ],
+    [
+     1.9,
+     "pop",
+     0.4
+    ],
+    [
+     2.0,
+     "pop",
+     0.4
+    ],
+    [
+     2.1,
+     "pop",
+     0.4
+    ]
+   ],
+   "heartbeat": {
+    "bpm": 70,
+    "gain": 0.6
+   },
+   "transition": {
+    "type": "slideleft",
+    "dur": 0.4,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "id": "s4_two_loops",
+   "kind": "circuit",
+   "dur": 7.2,
+   "params": {
+    "tag": "HEALTH, ILLUSTRATED · No.01",
+    "speed": 0.1,
+    "captions": [
+     {
+      "at": 0.2,
+      "text": "The right side sends blood to your lungs",
+      "size": 60,
+      "y": 420,
+      "highlight": "lungs",
+      "out": 3.4
+     },
+     {
+      "at": 3.6,
+      "text": "The left side sends it everywhere else",
+      "size": 60,
+      "y": 420,
+      "highlight": "everywhere"
+     }
+    ],
+    "labels": [
+     [
+      "PICKS UP O₂",
+      860,
+      640,
+      "#c8283c",
+      2.0
+     ],
+     [
+      "DROPS OFF O₂",
+      860,
+      1320,
+      "#2b3fd6",
+      4.0
+     ]
+    ],
+    "notes": [
+     {
+      "at": 5.0,
+      "text": "blue = oxygen-poor, a diagram convention: real blood is always red",
+      "size": 24,
+      "y": 1480
+     }
+    ]
+   },
+   "sfx": [
+    [
+     0.4,
+     "swish",
+     0.5
+    ],
+    [
+     2.0,
+     "pop"
+    ],
+    [
+     4.0,
+     "pop"
+    ]
+   ],
+   "transition": {
+    "type": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "s5_valves",
+   "kind": "heart_open",
+   "dur": 5.2,
+   "params": {
+    "tag": "HEALTH, ILLUSTRATED · No.01",
+    "y": 1040,
+    "s0": 1.3,
+    "s1": 1.38,
+    "zoom": 5.0,
+    "cut_at": 0.0,
+    "flow_at": 0.0,
+    "flow": 0.6,
+    "labels_at": 99,
+    "lubdub": true,
+    "lubdub_at": 0.8,
+    "captions": [
+     {
+      "at": 0.2,
+      "text": "Four valves keep it moving one way",
+      "size": 74,
+      "y": 400,
+      "highlight": "one"
+     }
+    ],
+    "notes": [
+     {
+      "at": 1.6,
+      "text": "lub: inflow valves shut · dub: outflow valves shut",
+      "y": 1480
+     }
+    ]
+   },
+   "heartbeat": {
+    "bpm": 70,
+    "gain": 0.9
+   },
+   "transition": {
+    "type": "circleclose",
+    "dur": 0.45,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "id": "s6_end",
+   "kind": "end_card",
+   "dur": 4.2,
+   "params": {
+    "bg": "#2b3fd6",
+    "ink": "#fffdf8",
+    "tag": "HEALTH, ILLUSTRATED · No.01",
+    "hero": "heart",
+    "src_at": 1.0,
+    "captions": [
+     {
+      "at": 0.2,
+      "text": "Two pumps. One beat.",
+      "size": 110,
+      "y": 450,
+      "highlight": "One",
+      "hl": "#ef5b43"
+     }
+    ],
+    "sources": [
+     "SOURCES",
+     "American Heart Association: heart.org",
+     "NHLBI: How the Heart Works",
+     "MedlinePlus: heart chambers"
+    ]
+   },
+   "sfx": [
+    [
+     0.2,
+     "swish",
+     0.5
+    ],
+    [
+     0.6,
+     "chime",
+     0.5
+    ]
+   ],
+   "heartbeat": {
+    "bpm": 70,
+    "gain": 0.4
+   }
+  }
+ ]
+}

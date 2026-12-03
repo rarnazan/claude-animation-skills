@@ -1,0 +1,98 @@
+{
+ "file": "reveal.mp4",
+ "width": 1080,
+ "height": 1080,
+ "fps": 60.0,
+ "duration": 9.0,
+ "aspect": "1:1",
+ "cuts_s": [],
+ "shot_lengths_s": [
+  9.0
+ ],
+ "asl_s": 9.0,
+ "hold_ratio": 0.746,
+ "on_twos": 0.0,
+ "motion_energy": 0.38,
+ "motion_peak_per_s": 1.89,
+ "palette": [
+  {
+   "hex": "#fdfdfd",
+   "share": 0.704
+  },
+  {
+   "hex": "#ebf4f8",
+   "share": 0.159
+  },
+  {
+   "hex": "#969fa9",
+   "share": 0.093
+  },
+  {
+   "hex": "#f8fdfe",
+   "share": 0.036
+  },
+  {
+   "hex": "#fdfdff",
+   "share": 0.005
+  },
+  {
+   "hex": "#fefefc",
+   "share": 0.001
+  },
+  {
+   "hex": "#fefeff",
+   "share": 0.001
+  },
+  {
+   "hex": "#fffdfe",
+   "share": 0.0
+  }
+ ],
+ "flatness": 0.806,
+ "edge_density": 0.064,
+ "luma_mean": 235.0,
+ "luma_sd": 45.0,
+ "sat_mean": 0.054,
+ "energy_curve": [
+  0.0,
+  0.2,
+  0.2,
+  0.2,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.1,
+  0.1,
+  0.1,
+  0.9,
+  0.2,
+  3.1,
+  0.4,
+  0.3,
+  0.3,
+  0.3,
+  1.2,
+  0.6,
+  0.1,
+  0.2,
+  0.3,
+  0.0,
+  0.2,
+  0.1,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.1,
+  0.0,
+  0.0,
+  1.8,
+  0.7,
+  0.2,
+  0.2,
+  0.1,
+  1.0,
+  0.0
+ ]
+}

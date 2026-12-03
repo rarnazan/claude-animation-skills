@@ -29,6 +29,14 @@ See them moving: **[novitckii.com/resources/animation-skills](https://novitckii.
 
 See them moving: **[novitckii.com/resources/animation-styles](https://novitckii.com/resources/animation-styles/)**
 
+### Health explainers (new)
+
+![Eighteen frames from the three health episodes](skills/health-editorial/examples/poster.jpg)
+
+| Skill | What it makes | Try it with |
+|---|---|---|
+| `/health-editorial` | **An editorial-style health explainer.** Flat organs and characters on warm paper, a colour code for oxygen-rich and oxygen-poor blood, word-by-word headlines and a source chip for every fact. Every medical claim is checked against primary sources before it is animated. Drawn in Python + SVG, edited from a JSON manifest with FFmpeg. Comes with three finished episodes: the heart, handwashing and breathing. | `How does a fever work?` |
+
 ## Install
 
 You need macOS or Linux with **ffmpeg**, **Node.js 18+** and **Python 3.9+**.
